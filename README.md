@@ -1,2 +1,0 @@
-# Nyro-Hub
-Melhor hub 
